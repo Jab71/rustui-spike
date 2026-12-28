@@ -4,8 +4,6 @@ import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.app.AppCompatDelegate
-import androidx.appcompat.content.res.AppCompatResources
-import androidx.core.content.ContextCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.example.rustui.databinding.ActivityMainBinding
@@ -54,16 +52,7 @@ class MainActivity : AppCompatActivity() {
                 .show()
         }
 
-        // M3 Switch: во включённом состоянии на бегунке — галочка (аналог Compose thumbContent).
-        val defaultThumb = binding.switchDemo.thumbDrawable
-        val checkIcon = AppCompatResources.getDrawable(
-            this,
-            com.google.android.material.R.drawable.ic_m3_chip_check
-        )?.mutate()?.apply {
-            setTint(ContextCompat.getColor(this@MainActivity, R.color.on_surface_variant))
-        }
         binding.switchDemo.setOnCheckedChangeListener { _, isChecked ->
-            binding.switchDemo.thumbDrawable = if (isChecked) checkIcon else defaultThumb
             Snackbar.make(binding.root, "Switch: $isChecked", Snackbar.LENGTH_LONG).show()
         }
 
