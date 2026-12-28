@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RustUiSpike</string>
+    <string name="title_mockup">Rust + AOSP Material</string>
+    <string name="subtitle_mockup">Макет стандартных виджетов, светлая тема</string>
+    <string name="input_hint">Текст для Rust</string>
+    <string name="btn_echo">Отправить в Rust</string>
+    <string name="result_placeholder">Результат Rust появится здесь</string>
+    <string name="btn_outlined">Outlined</string>
+    <string name="btn_text">Text button</string>
+    <string name="card_title">Карточка MaterialCardView</string>
+    <string name="switch_label">MaterialSwitch</string>
+    <string name="checkbox_label">MaterialCheckBox</string>
+    <string name="fab_description">FAB</string>
+</resources>
